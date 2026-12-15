@@ -1,4 +1,4 @@
-ellPPD-MOD 2
+CellPPD-MOD 2
 
 Prediction and design of chemically modified cell-penetrating peptides (CPPs)
 
