@@ -1,4 +1,4 @@
-<h1 align="center">CellPPD-MOD 2</h1>
+<h1 align="center">CellPPD-MOD2</h1>
 
 <p align="center">
   <b>Prediction and design of chemically modified cell-penetrating peptides (CPPs)</b>
